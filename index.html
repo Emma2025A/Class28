@@ -1,0 +1,22 @@
+<html>
+    <head>
+        <title>Array Sorting</title>
+    </head>
+    <body>
+        <h2>Array sorting</h2>
+        <button onclick="ascending()">Ascending</button>
+        <button onclick="descending()">descending</button>
+        <p id="result"></p>
+        <script>
+            var numbers=[7823, 219, 832, 7389];
+            document.getElementById("result").innerHTML=numbers;
+            function ascending(){
+                numbers.sort(function(a , b){return a-b});
+                document.getElementById("result").innerHTML=numbers;
+            }function descending(){
+                numbers.sort(function(a , b){return b-a});
+                document.getElementById("result").innerHTML=numbers;
+            }
+        </script>
+    </body>
+</html>
